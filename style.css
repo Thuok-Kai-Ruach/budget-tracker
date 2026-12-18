@@ -1,0 +1,185 @@
+
+/* General Page Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header Styling */
+header {
+    background-color: #176b52;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
+    border-radius: 50%;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Section Styling */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #176b52;
+    margin-top: 0;
+}
+
+/* Form Styling */
+.add-expense-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.add-expense-section input,
+.add-expense-section select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Advanced CSS Selector 1: Focus */
+input:focus,
+select:focus {
+    outline: none;
+    border: 2px solid #176b52;
+    background-color: #f0fff8;
+}
+
+/* Advanced CSS Selector 2: Negation */
+input:not([type="submit"]) {
+    width: 100%;
+}
+
+/* Button Styling */
+button {
+    background-color: #176b52;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #104b39;
+}
+
+/* Expense Table Styling */
+.expenses-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Advanced CSS Selector 3: Descendant */
+.expenses-section td,
+.expenses-section th {
+    border: 1px solid #ddd;
+    padding: 14px;
+    text-align: left;
+}
+
+/* Table Header */
+.expenses-section thead {
+    background-color: #176b52;
+    color: white;
+}
+
+/* Advanced CSS Selector 4: Position */
+tr:nth-child(even) {
+    background-color: #e8f5ef;
+}
+
+/* Table Row Hover */
+.expenses-section tbody tr:hover {
+    background-color: #cce8da;
+    transition: background-color 0.3s ease;
+}
+
+/* Instructions Section */
+.instructions-section summary {
+    font-weight: bold;
+    color: #176b52;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.instructions-section details p {
+    line-height: 1.6;
+}
+
+/* Video Section */
+.video-section {
+    text-align: center;
+}
+
+.video-section iframe {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #176b52;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    .logo-container {
+        flex-direction: column;
+    }
+
+    .expenses-section {
+        overflow-x: auto;
+    }
+
+    .expenses-section table {
+        min-width: 550px;
+    }
+}
