@@ -1,0 +1,369 @@
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap');
+
+/* Color Palette */
+:root {
+    --primary: #176b45;
+    --secondary: #2e9d68;
+    --light-green: #e8f5ed;
+    --background: #f4f7f5;
+    --white: #ffffff;
+    --text: #26352d;
+    --border: #dce7df;
+}
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1, h2 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary);
+}
+
+h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Page Heading Card */
+header {
+    max-width: 1000px;
+    margin: 0 auto 25px;
+    padding: 30px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+header p {
+    color: #68776d;
+    margin-bottom: 0;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Expense Form Card */
+.add-expense-section {
+    background-color: var(--white);
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Form Layout */
+form {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 15px;
+    align-items: center;
+}
+
+label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+/* Form Inputs */
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: #fbfdfb;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    color: var(--text);
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(46, 157, 104, 0.12);
+}
+
+/* Add Expense Button */
+button {
+    grid-column: 2;
+    padding: 13px 22px;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--secondary);
+}
+
+/* Expense Table Card */
+.expenses-section {
+    background-color: var(--white);
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow-x: auto;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    padding: 15px;
+    background-color: var(--primary);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+td {
+    padding: 14px 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+/* Alternating Table Rows */
+tbody tr:nth-child(even) {
+    background-color: var(--light-green);
+}
+
+tbody tr:nth-child(odd) {
+    background-color: var(--white);
+}
+
+tbody tr:hover {
+    background-color: #d8eddf;
+}
+
+/* Instructions Section */
+.instructions-section {
+    background-color: var(--white);
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+summary {
+    color: var(--primary);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+details p {
+    padding-left: 10px;
+    color: #536158;
+}
+
+/* Budgeting Video Section */
+.video-section {
+    background-color: var(--white);
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.video-section iframe {
+    width: 100%;
+    max-width: 560px;
+    height: 315px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    border-radius: 12px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header,
+    .add-expense-section,
+    .expenses-section,
+    .instructions-section,
+    .video-section {
+        padding: 18px;
+    }
+
+    .logo-container {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    button {
+        grid-column: 1;
+        width: 100%;
+    }
+
+    table {
+        min-width: 500px;
+    }
+
+    .video-section iframe {
+        height: 220px;
+    }
+}
+
+
+
+   
+
+
+
+
+
+
+   
+
+
+
+
+
+
+
+/* Advanced CSS Selector 3: Descendant */
+.expenses-section td,
+.expenses-section th {
+    border: 1px solid #ddd;
+    padding: 14px;
+    text-align: left;
+}
+
+/* Table Header */
+.expenses-section thead {
+    background-color: #176b52;
+    color: white;
+}
+
+/* Advanced CSS Selector 4: Position */
+tr:nth-child(even) {
+    background-color: #e8f5ef;
+}
+
+/* Table Row Hover */
+.expenses-section tbody tr:hover {
+    background-color: #cce8da;
+    transition: background-color 0.3s ease;
+}
+
+/* Instructions Section */
+.instructions-section summary {
+    font-weight: bold;
+    color: #176b52;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.instructions-section details p {
+    line-height: 1.6;
+}
+
+/* Video Section */
+.video-section {
+    text-align: center;
+}
+
+.video-section iframe {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #176b52;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    .logo-container {
+        flex-direction: column;
+    }
+
+    .expenses-section {
+        overflow-x: auto;
+    }
+
+    .expenses-section table {
+        min-width: 550px;
+    }
+}
